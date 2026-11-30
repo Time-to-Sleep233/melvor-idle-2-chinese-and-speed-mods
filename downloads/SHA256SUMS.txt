@@ -9,3 +9,4 @@ bfeb61bf03a2d4bc5277c711f47185372347d404d7c739eaf5822e85f9bb7dd3  MelvorIdle2-zh
 40f101141c8a6acba845d3b92f2c718b0d6466fc8eae531bfdf6b3e09e8c803f  MelvorIdle2-Speed-v0.3.13-EA-0.11.7.zip
 912e45dccd17e6caa62ba7fcf698c44aa1c8ec1555d23a89638beb3377f606b3  MelvorIdle2-Speed-v0.3.14-EA-0.11.7.zip
 a3694b3e8a51f1c66080821c014039dcd461859baa7b78c7ae8795fd5a6593f7  MelvorIdle2-Speed-v0.3.16-EA-0.11.7.zip
+50767a44b0e4f2fc0d2aee1a92cf89c039b676ce575d7d918d4d474052d64f9d  MelvorIdle2-Speed-v0.3.17-test-EA-0.11.7.zip
