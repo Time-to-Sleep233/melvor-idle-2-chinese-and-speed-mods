@@ -4,8 +4,8 @@
 
 ## 下载
 
-- [下载简体中文汉化 v0.6.21](https://raw.githubusercontent.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/main/downloads/MelvorIdle2-zhCN-v0.6.21-EA-0.11.8.zip)
-- [下载加速 MOD v0.3.18-test](https://raw.githubusercontent.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/main/downloads/MelvorIdle2-Speed-v0.3.18-test-EA-0.11.8.zip)
+- [下载简体中文汉化 v0.6.21](https://github.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/releases/download/ea-0.11.8-mods-2026-12-02/MelvorIdle2-zhCN-v0.6.21-EA-0.11.8.zip)
+- [下载加速 MOD v0.3.18-test](https://github.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/releases/download/ea-0.11.8-mods-2026-12-02/MelvorIdle2-Speed-v0.3.18-test-EA-0.11.8.zip)
 
 这两个包适用于 Windows Steam EA **v0.11.8-alpha / Build 27079290**。旧版游戏请选用[历史版本](downloads)，不要跨 Build 安装。请下载 MOD 安装包，不要用 GitHub 自动生成的源码 ZIP。
 
