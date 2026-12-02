@@ -4,18 +4,17 @@
 
 ## 下载
 
-- [下载简体中文汉化 v0.6.14](https://github.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/releases/download/release-2026-11-23-zhcn-v0.6.14/MelvorIdle2-zhCN-v0.6.14-footer-countdown.zip)
-- [下载加速 MOD v0.3.17-test（安装体验测试版）](https://raw.githubusercontent.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/52c5c157fda7947c2bc2a465076f268fd8c17ccd/downloads/MelvorIdle2-Speed-v0.3.17-test-EA-0.11.7.zip)
-  不想用测试版？可继续下载[上一版 v0.3.16](https://raw.githubusercontent.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/09891bf254d686ed174d9a534758bf1c251c3989/downloads/MelvorIdle2-Speed-v0.3.16-EA-0.11.7.zip)。
+- [下载简体中文汉化 v0.6.21](https://raw.githubusercontent.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/main/downloads/MelvorIdle2-zhCN-v0.6.21-EA-0.11.8.zip)
+- [下载加速 MOD v0.3.18-test](https://raw.githubusercontent.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/main/downloads/MelvorIdle2-Speed-v0.3.18-test-EA-0.11.8.zip)
 
-也可分别查看[汉化发布页](https://github.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/releases/tag/release-2026-11-23-zhcn-v0.6.14)与[旧版加速 MOD 发布页](https://github.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/releases/tag/release-2026-11-19-r1)。请下载 MOD 安装包，不要下载 GitHub 自动生成的源码压缩包。
+这两个包适用于 Windows Steam EA **v0.11.8-alpha / Build 27079290**。旧版游戏请选用[历史版本](downloads)，不要跨 Build 安装。请下载 MOD 安装包，不要用 GitHub 自动生成的源码 ZIP。
 
 ## 版本与用途
 
 | MOD | 版本 | Steam 游戏版本 | 功能 |
 | --- | --- | --- | --- |
-| 简体中文汉化 | v0.6.14 | `0.11.6-alpha.1` / Build `26724394` | 在已有中文词条的基础上补译、校对。本版修复底部升级倒计时更新时引起的界面伸缩，保留中文时间单位。 |
-| 加速 MOD | v0.3.17-test | 0.11.7-alpha / Build 26886380 | 安装器自动检查在线脚本与离线补丁。按住 ⋮⋮ 拖动面板，位置自动保存；右键点 ⋮⋮ 复位。F8 切换倍速，F9 隐藏或显示。 |
+| 简体中文汉化 | v0.6.21 | 0.11.8-alpha / Build 27079290 | 补齐新星图、商店排序、祝福核心配方、伐木属性和装备说明；修复动态占星进度夹杂英文、长说明换行和对白段落问题。 |
+| 加速 MOD | v0.3.18-test | 0.11.8-alpha / Build 27079290 | 适配新版离线结算。按住 ⋮⋮ 拖动面板，右键复位。F8 切换倍速，F9 隐藏或显示。 |
 
 离线补丁生效时，可选 72 小时（默认，保留更长的原版加成）或无限时。F7 切换离线是否沿用上次退出时的倍速。从 v0.3.14 升级时，旧的「原版」和「48 小时」会改为 72 小时，不会自动开启无限时。EA 更新可能改变兼容性，不要在版本不匹配时强行安装离线补丁。
 
@@ -28,7 +27,7 @@
 
 离线补丁只适配上表中的 Steam Build。该 Build 下，如果原生 DLL 缺失或无法识别，安装器不会补写或覆盖它，只安装在线脚本；如果认出旧补丁但原版备份丢失或损坏，则停止升级，保留现状。遇到异常可运行 `运行诊断.bat`，不要自行替换 DLL。
 
-**测试范围：**本测试版验证了安装、覆盖升级和失败回滚。安装通过不等于游戏已加载 MOD，也不能证明实际离线收益。要验证离线跟随，请进角色设好倍率，正常退出后再进同一角色，查看游戏里的结算时间和收益。
+**测试范围：**在隔离环境验证了两款 MOD 合装、覆盖升级、分别卸载和回滚。汉化通过 422 组动态文案与长说明排版回归；加速验证了在线 2×/50×、同角色退出倍率和 72 小时／无限时两档原生计时。没有用真实存档验证具体掉落或经验收益。
 
 ## 遇到问题
 

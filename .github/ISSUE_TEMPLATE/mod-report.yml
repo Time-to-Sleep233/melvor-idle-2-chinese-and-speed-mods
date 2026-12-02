@@ -23,7 +23,7 @@ body:
     attributes:
       label: 游戏与 MOD 版本
       description: 写出游戏版本或 Steam Build ID，以及已安装的 MOD 版本；找不到的项可填“不清楚”。
-      placeholder: "例如：0.11.6-alpha.1 / Build 26724394；汉化 v0.6.12，加速 v0.3.11"
+      placeholder: "例如：0.11.8-alpha / Build 27079290；汉化 v0.6.21，加速 v0.3.18-test"
     validations:
       required: true
   - type: textarea
