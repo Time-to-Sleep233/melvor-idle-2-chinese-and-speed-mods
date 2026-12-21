@@ -4,7 +4,8 @@ Windows Steam 抢先体验版（EA，App ID `3218350`）的非官方加速 MOD�
 
 ## 下载
 
-- [加速 MOD v0.3.20-test](https://github.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/releases/download/ea-0.11.9-speed-2026-12-18/MelvorIdle2-Speed-v0.3.20-test-EA-0.11.9-Build27492932.zip)：仅适用于 **Steam EA v0.11.9-alpha / Build 27492932**。
+- [加速 MOD v0.3.21-test](https://github.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/releases/download/ea-0.11.9-speed-2026-12-21/MelvorIdle2-Speed-v0.3.21-test-EA-0.11.9-Build27559172.zip)：仅适用于 **Steam EA v0.11.9-alpha / Build 27559172**。
+- [12 月 18 日旧版加速 v0.3.20-test](https://github.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/releases/tag/ea-0.11.9-speed-2026-12-18)：仅匹配 **Build 27492932**。
 - [12 月 16 日旧版发布](https://github.com/Time-to-Sleep233/melvor-idle-2-chinese-and-speed-mods/releases/tag/ea-0.11.9-mods-2026-12-16)：汉化 v0.6.23 和加速 v0.3.19-test，仅匹配 **Build 27435141**。其他旧包见[历史版本](downloads)。
 
 请下载 Release 里的 MOD ZIP，不要下载 GitHub 自动生成的源码 ZIP，也不要跨 Build 安装。
